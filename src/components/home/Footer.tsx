@@ -166,14 +166,22 @@ export function Footer() {
           </a>
 
           <div className="flex flex-col items-center gap-[13px] md:flex-row md:flex-wrap md:justify-end md:gap-10">
-            <Image
-              src="/images/TB-trusted-on-transparent-dark-bg.svg"
-              alt="Trusted on TechBehemoths"
-              width={182}
-              height={65}
-              unoptimized
-              className="h-[50px] w-[151px] object-contain md:h-auto md:w-[168px]"
-            />
+            <a
+              href="https://techbehemoths.com/company/codezela-technologies"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-techbehemoths-verification=""
+            >
+              <Image
+                src="/images/TB-trusted-on-transparent-dark-bg.svg"
+                alt=""
+                width={182}
+                height={65}
+                unoptimized
+                className="h-[50px] w-[151px] object-contain md:h-auto md:w-[168px]"
+              />
+              <span className="sr-only">Verified on TechBehemoths</span>
+            </a>
             <Image
               src="/images/image-1.png.webp"
               alt="Trustpilot five star rating"
